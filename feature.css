@@ -1,0 +1,278 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #f5eff3;
+    color: #222;
+}
+
+.wrapper{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding: 100px 0;
+    margin-top: 100px;
+    align-content: center;
+}
+
+/* ================= TOP SECTION ================= */
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:80px;
+}
+
+.left{
+    width:40%;
+    margin-top: 250px;
+}
+
+.our{
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #c61d61;
+    font-family: Katibe, serif;
+}
+
+.left h1{
+    font-size:42px;
+    margin:15px 0 30px;
+    position:relative;
+    display:inline-block;
+    font-family: Katibeh, serif;
+}
+
+.left h1::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-10px;
+    width:60px;
+    height:4px;
+    background:#ff2f7a;
+    border-radius:5px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #f03560;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+}
+
+/* ================= CARDS ================= */
+
+.right{
+    width:55%;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    margin-top: -115px;
+}
+
+.card{
+    background: #fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:all .4s ease;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 25px 50px rgba(0,0,0,0.15);
+}
+
+/* Stagger effect */
+.card:nth-child(2),
+.card:nth-child(4){
+    margin-top:50px;
+}
+
+.card:nth-child(5){
+    grid-column:1 / span 2;
+    width:60%;
+}
+
+.icon{
+    width:55px;
+    height:55px;
+    background: #ffe6f0;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:18px;
+}
+
+.icon svg{
+    width:24px;
+    height:24px;
+    stroke:#c61d61;
+    stroke-width:2;
+    fill:none;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+.card h4{
+    margin-bottom:10px;
+    font-size:17px;
+    color:#111;
+}
+
+.h44{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display:block;
+    bottom:-10px;
+    width:60px;
+    height:4px;
+    background:#c61d61;;
+    border-radius:5px;
+}
+.card p{
+    font-size:14px;
+    color:#666;
+}
+
+/* ================= KEY FEATURES ================= */
+
+.key{
+    margin-top:180px;
+    text-align:center;
+}
+
+.key h2{
+    margin-bottom:80px;
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:80px;
+    margin-bottom:120px;
+}
+
+.text{
+    width:45%;
+    text-align:left;
+}
+
+.text h3{
+    margin-bottom:15px;
+    color:#c61d61;
+}
+
+.text p{
+    color:#666;
+    font-size:15px;
+}
+
+.image{
+    width:45%;
+    opacity:0;
+    transform:translateY(40px);
+    transition:.8s ease;
+}
+
+.image img{
+    width:100%;
+    border-radius:20px;
+}
+
+.image.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .top{
+        flex-direction:column;
+    }
+
+    .left,.right{
+        width:100%;
+    }
+
+    .right{
+        grid-template-columns:1fr;
+    }
+
+    .card:nth-child(2),
+    .card:nth-child(4),
+    .card:nth-child(5){
+        margin-top:0;
+        width:100%;
+        grid-column:auto;
+    }
+
+    .row{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .text,.image{
+        width:100%;
+    }
+}
+
+.image video{
+    width:100%;
+    border-radius:20px;
+    display:block;
+}
+
+/* same fade animation */
+.image.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+/* second section */
+
+.iconi{
+    background:radial-gradient(circle at 30% 40%, #fce1e3, transparent 60%),
+    radial-gradient(circle at 70% 70%, #f7e9ea, transparent 60%),
+    #fdc8cf;
+
+    height: 500px;
+    margin-left: -63px;
+    margin-right: -63px;
+    padding-bottom: 600px;
+    margin-bottom: -200px;
+    /* background: linear-gradient(
+    135deg,
+    #ea8396 0%,
+    #FBE3DC 50%,
+    #f2acb0 90%,
+    #e58a93 500% 
+); */
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#features{
+    scroll-margin-top: 100px; /* adjust based on header height */
+}

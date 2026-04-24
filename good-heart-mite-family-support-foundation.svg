@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+
+  <!-- Outer Circle -->
+  <circle cx="300" cy="300" r="260" fill="white" stroke="#1E6BD6" stroke-width="14"></circle>
+
+  <!-- Inner Circle -->
+  <circle cx="300" cy="300" r="220" fill="#E6F2FF" stroke="#4A90E2" stroke-width="3"></circle>
+
+  <!-- Top Text: GOOD HEART MITE (smaller, matching bottom) -->
+  <text x="300" y="160" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E6BD6">
+        GOOD HEART MITE
+  </text>
+
+  <!-- Heart -->
+  <path d="M300 380
+           C220 320,180 290,180 230
+           C180 190,210 160,250 160
+           C275 160,295 180,300 205
+           C305 180,325 160,350 160
+           C390 160,420 190,420 230
+           C420 290,380 320,300 380Z" fill="#1E6BD6"></path>
+
+  <!-- Helping Hands -->
+  <path d="M230 310
+           C255 295,280 300,300 315
+           C275 330,250 330,230 310Z" fill="#4A90E2"></path>
+
+  <path d="M370 310
+           C345 295,320 300,300 315
+           C325 330,350 330,370 310Z" fill="#4A90E2"></path>
+
+  <!-- Family Symbol -->
+  <circle cx="270" cy="245" r="12" fill="white"></circle>
+  <circle cx="330" cy="245" r="12" fill="white"></circle>
+
+  <rect x="264" y="258" width="12" height="35" rx="5" fill="white"></rect>
+  <rect x="324" y="258" width="12" height="35" rx="5" fill="white"></rect>
+
+  <circle cx="300" cy="265" r="10" fill="white"></circle>
+  <rect x="295" y="275" width="10" height="28" rx="4" fill="white"></rect>
+
+  <path d="M276 270 L295 275" stroke="white" stroke-width="5"></path>
+  <path d="M324 270 L305 275" stroke="white" stroke-width="5"></path>
+
+  <!-- Bottom Text: FAMILY SUPPORT FOUNDATION -->
+  <text x="300" y="460" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E6BD6">
+        FAMILY SUPPORT FOUNDATION
+  </text>
+
+</svg>
